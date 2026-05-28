@@ -8,6 +8,9 @@ A movie recommendation system built using:
 ## 📦 Dataset
 - MovieLens dataset from Kaggle
 
+## Poster image
+- API key from OMDb
+
 ## 🚀 How to Run
 
 ### 1. Install dependencies
